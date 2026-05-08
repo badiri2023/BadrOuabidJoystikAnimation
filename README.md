@@ -1,3 +1,21 @@
+
+!!!!!!!!!!!!!!TENEMOS EL NOTE EN WS1, INCIAR MEDIANTE NODE.!!!!!!!!!!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # comunicationsgdx
 
 A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
